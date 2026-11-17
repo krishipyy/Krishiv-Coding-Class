@@ -12,3 +12,5 @@ print()
 #search dictionary for country code of Japan
 print("Country Code for Japan is ")
 print(country_code.get('Japan','Not Found'))
+
+#L23 Hw Student Subject Record Cleaner.py
